@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录访问相册</title>
+    <style>
+        /* 粉白色风格 */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 微软雅黑;
+            background: #fff5f8; /* 粉白色背景 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .login-box {
+            width: 300px;
+            padding: 30px;
+            background: #fff9fc; /* 浅粉色登录框 */
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(255, 182, 193, 0.2); /* 粉色阴影 */
+            text-align: center;
+        }
+        .login-box h2 {
+            color: #e63946; /* 粉色标题 */
+            margin-bottom: 20px;
+        }
+        .login-box input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ffccd5; /* 粉色边框 */
+            border-radius: 5px;
+            font-size: 14px;
+            background: #fff;
+        }
+        .login-box button {
+            width: 95%;
+            padding: 12px;
+            background: #ff8fa3; /* 粉色按钮 */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .login-box button:hover {
+            background: #ff758f; /* 深一点的粉色 hover */
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>请登录</h2>
+        <input type="text" id="user" placeholder="用户名">
+        <input type="password" id="pwd" placeholder="密码">
+        <button onclick="checkLogin()">登录</button>
+    </div>
+
+    <script>
+        function checkLogin() {
+            const correctUser = "lilard";
+            const correctPwd = "251019";
+            const inputUser = document.getElementById("user").value;
+            const inputPwd = document.getElementById("pwd").value;
+
+            if (inputUser === correctUser && inputPwd === correctPwd) {
+                window.location.href = "album.html";
+            } else {
+                alert("不对再好好想想，纪念日！");
+            }
+        }
+    </script>
+</body>
+</html>
